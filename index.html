@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess-The-Number</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="header">Guess The Number Game!</h1>
+    <div class="container">
+      <div class="gen-container" id="gencon">
+        <h4 class="sub-header">(Click Generate Button To Play The Game.)</h4>
+        <button class="genbtn" id="genbtn">Generate</button>
+      </div>
+      <div class="alert" id="alertcon">
+        <h3>
+          The random number has been generated. Now guess the number from 0 to
+          100.
+        </h3>
+        <button class="okay" id="okay">Okay</button>
+      </div>
+      <div class="play-conatiner" id="playcon">
+        <div class="inp-container">
+          <input
+            type="number"
+            id="numinp"
+            class="numinp"
+            placeholder="Enter number from 0 - 100"
+          />
+          <button class="submit" id="submit">Submit</button>
+        </div>
+        <h4 class="guess-msg" id="guess-msg">* hint will show here.</h4>
+        <div class="res-container">
+          <div class="attempted">
+            <span class="acount" id="acount">0</span>
+            <h4>Your no. of attemps</h4>
+          </div>
+          <div class="attempt-left">
+            <span class="lcount" id="lcount">10</span>
+            <h4>No. of attemps left</h4>
+          </div>
+        </div>
+      </div>
+      <div class="win-message" id="win-message">
+        <h2 class="win-heading">You Win 🎉</h2>
+        <p class="win-text">You Guess The Correct Number!</p>
+        <img src="./images/won.png" alt="Win Image" class="win-img" />
+        <button class="win-restart" id="restart-win">Restart</button>
+      </div>
+      <div class="lose-message" id="lose-message">
+        <h2 class="lose-heading">You lose 🎉</h2>
+        <p class="lose-text">Maximum Attempt Reached! Play Again...</p>
+        <img src="./images/lose.png" alt="lose Image" class="lose-img" />
+        <button class="lose-restart" id="restart-lose">Restart</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
